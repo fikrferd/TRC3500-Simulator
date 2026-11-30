@@ -1,3 +1,5 @@
+This app simulate Schneider Electric SpaceLogic Touchscreen Room Controller TRC3500.
+
 How it behaves
 
 Room first: the app opens on a hotel room with the TRC mounted on the wall next to the bed. Tapping it zooms into simulation mode.
